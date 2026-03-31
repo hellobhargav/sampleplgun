@@ -1,0 +1,1258 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Tollywood Movies Dataset</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.datatables.net/2.3.7/css/dataTables.dataTables.min.css">
+</head>
+
+<body>
+
+
+    <div class="container p-5">
+        <h2>Tollywood Movies Dataset (100 Entries)</h2>
+        <table class=" table table-bordered" id="myTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Title</th>
+                    <th>Year</th>
+                    <th>Lead Actor</th>
+                    <th>Director</th>
+                    <th>Genre</th>
+                    <th>Budget ₹Cr</th>
+                    <th>Box Office ₹Cr</th>
+                    <th>Verdict</th>
+                    <th>IMDb</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Baahubali: The Beginning</td>
+                    <td>2015</td>
+                    <td>Prabhas</td>
+                    <td>S. S. Rajamouli</td>
+                    <td>Action</td>
+                    <td>180</td>
+                    <td>650</td>
+                    <td>Blockbuster</td>
+                    <td>8.0</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>Baahubali 2</td>
+                    <td>2017</td>
+                    <td>Prabhas</td>
+                    <td>S. S. Rajamouli</td>
+                    <td>Action</td>
+                    <td>250</td>
+                    <td>1800</td>
+                    <td>ATBB</td>
+                    <td>8.2</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>RRR</td>
+                    <td>2022</td>
+                    <td>NTR, Ram Charan</td>
+                    <td>S. S. Rajamouli</td>
+                    <td>Action</td>
+                    <td>550</td>
+                    <td>1200</td>
+                    <td>Blockbuster</td>
+                    <td>7.9</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Pushpa</td>
+                    <td>2021</td>
+                    <td>Allu Arjun</td>
+                    <td>Sukumar</td>
+                    <td>Action</td>
+                    <td>200</td>
+                    <td>360</td>
+                    <td>Hit</td>
+                    <td>7.6</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Arjun Reddy</td>
+                    <td>2017</td>
+                    <td>Vijay Deverakonda</td>
+                    <td>Sandeep Reddy Vanga</td>
+                    <td>Drama</td>
+                    <td>5</td>
+                    <td>50</td>
+                    <td>Blockbuster</td>
+                    <td>8.1</td>
+                </tr>
+
+                <tr>
+                    <td>6</td>
+                    <td>Geetha Govindam</td>
+                    <td>2018</td>
+                    <td>Vijay Deverakonda</td>
+                    <td>Parasuram</td>
+                    <td>Romance</td>
+                    <td>5</td>
+                    <td>130</td>
+                    <td>Blockbuster</td>
+                    <td>7.7</td>
+                </tr>
+                <tr>
+                    <td>7</td>
+                    <td>Ala Vaikunthapurramuloo</td>
+                    <td>2020</td>
+                    <td>Allu Arjun</td>
+                    <td>Trivikram</td>
+                    <td>Drama</td>
+                    <td>100</td>
+                    <td>260</td>
+                    <td>Blockbuster</td>
+                    <td>7.3</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>Maharshi</td>
+                    <td>2019</td>
+                    <td>Mahesh Babu</td>
+                    <td>Vamshi Paidipally</td>
+                    <td>Drama</td>
+                    <td>100</td>
+                    <td>175</td>
+                    <td>Hit</td>
+                    <td>7.2</td>
+                </tr>
+                <tr>
+                    <td>9</td>
+                    <td>Sarileru Neekevvaru</td>
+                    <td>2020</td>
+                    <td>Mahesh Babu</td>
+                    <td>Anil Ravipudi</td>
+                    <td>Action</td>
+                    <td>75</td>
+                    <td>260</td>
+                    <td>Blockbuster</td>
+                    <td>6.0</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>Pokiri</td>
+                    <td>2006</td>
+                    <td>Mahesh Babu</td>
+                    <td>Puri Jagannadh</td>
+                    <td>Action</td>
+                    <td>12</td>
+                    <td>40</td>
+                    <td>Industry Hit</td>
+                    <td>8.0</td>
+                </tr>
+
+                <tr>
+                    <td>11</td>
+                    <td>Magadheera</td>
+                    <td>2009</td>
+                    <td>Ram Charan</td>
+                    <td>S. S. Rajamouli</td>
+                    <td>Fantasy</td>
+                    <td>40</td>
+                    <td>150</td>
+                    <td>Blockbuster</td>
+                    <td>7.7</td>
+                </tr>
+                <tr>
+                    <td>12</td>
+                    <td>Gabbar Singh</td>
+                    <td>2012</td>
+                    <td>Pawan Kalyan</td>
+                    <td>Harish Shankar</td>
+                    <td>Action</td>
+                    <td>30</td>
+                    <td>150</td>
+                    <td>Blockbuster</td>
+                    <td>7.1</td>
+                </tr>
+                <tr>
+                    <td>13</td>
+                    <td>Attarintiki Daredi</td>
+                    <td>2013</td>
+                    <td>Pawan Kalyan</td>
+                    <td>Trivikram</td>
+                    <td>Drama</td>
+                    <td>50</td>
+                    <td>187</td>
+                    <td>Blockbuster</td>
+                    <td>7.3</td>
+                </tr>
+                <tr>
+                    <td>14</td>
+                    <td>Jalsa</td>
+                    <td>2008</td>
+                    <td>Pawan Kalyan</td>
+                    <td>Trivikram</td>
+                    <td>Action</td>
+                    <td>25</td>
+                    <td>50</td>
+                    <td>Hit</td>
+                    <td>7.4</td>
+                </tr>
+                <tr>
+                    <td>15</td>
+                    <td>Race Gurram</td>
+                    <td>2014</td>
+                    <td>Allu Arjun</td>
+                    <td>Surender Reddy</td>
+                    <td>Action</td>
+                    <td>50</td>
+                    <td>100</td>
+                    <td>Blockbuster</td>
+                    <td>7.3</td>
+                </tr>
+                <tr>
+                    <td>16</td>
+                    <td>Julayi</td>
+                    <td>2012</td>
+                    <td>Allu Arjun</td>
+                    <td>Trivikram</td>
+                    <td>Action</td>
+                    <td>35</td>
+                    <td>70</td>
+                    <td>Hit</td>
+                    <td>7.2</td>
+                </tr>
+                <tr>
+                    <td>17</td>
+                    <td>Fidaa</td>
+                    <td>2017</td>
+                    <td>Varun Tej</td>
+                    <td>Sekhar Kammula</td>
+                    <td>Romance</td>
+                    <td>10</td>
+                    <td>90</td>
+                    <td>Blockbuster</td>
+                    <td>7.4</td>
+                </tr>
+                <tr>
+                    <td>18</td>
+                    <td>Love Story</td>
+                    <td>2021</td>
+                    <td>Naga Chaitanya</td>
+                    <td>Sekhar Kammula</td>
+                    <td>Romance</td>
+                    <td>30</td>
+                    <td>60</td>
+                    <td>Hit</td>
+                    <td>6.9</td>
+                </tr>
+                <tr>
+                    <td>19</td>
+                    <td>Eega</td>
+                    <td>2012</td>
+                    <td>Nani</td>
+                    <td>S. S. Rajamouli</td>
+                    <td>Fantasy</td>
+                    <td>30</td>
+                    <td>125</td>
+                    <td>Blockbuster</td>
+                    <td>7.7</td>
+                </tr>
+                <tr>
+                    <td>20</td>
+                    <td>Leader</td>
+                    <td>2010</td>
+                    <td>Rana Daggubati</td>
+                    <td>Sekhar Kammula</td>
+                    <td>Drama</td>
+                    <td>15</td>
+                    <td>30</td>
+                    <td>Average</td>
+                    <td>7.2</td>
+                </tr>
+
+
+
+                <tr>
+                    <td>21</td>
+                    <td>Seethamma Vakitlo Sirimalle Chettu</td>
+                    <td>2013</td>
+                    <td>Mahesh Babu, Venkatesh</td>
+                    <td>Srinivas Avasarala</td>
+                    <td>Family Drama</td>
+                    <td>35</td>
+                    <td>110</td>
+                    <td>Hit</td>
+                    <td>7.5</td>
+                </tr>
+                <tr>
+                    <td>22</td>
+                    <td>Dhruva</td>
+                    <td>2016</td>
+                    <td>Ram Charan</td>
+                    <td>Suvendu Chowdhury</td>
+                    <td>Action</td>
+                    <td>50</td>
+                    <td>120</td>
+                    <td>Hit</td>
+                    <td>7.0</td>
+                </tr>
+                <tr>
+                    <td>23</td>
+                    <td>Sarrainodu</td>
+                    <td>2016</td>
+                    <td>Allu Arjun</td>
+                    <td>Boyapati Srinu</td>
+                    <td>Action</td>
+                    <td>40</td>
+                    <td>150</td>
+                    <td>Blockbuster</td>
+                    <td>6.8</td>
+                </tr>
+                <tr>
+                    <td>24</td>
+                    <td>Race Gurram</td>
+                    <td>2014</td>
+                    <td>Allu Arjun</td>
+                    <td>Surender Reddy</td>
+                    <td>Action</td>
+                    <td>50</td>
+                    <td>100</td>
+                    <td>Blockbuster</td>
+                    <td>7.3</td>
+                </tr>
+                <tr>
+                    <td>25</td>
+                    <td>Businessman</td>
+                    <td>2012</td>
+                    <td>Mahesh Babu</td>
+                    <td>Puri Jagannadh</td>
+                    <td>Action</td>
+                    <td>40</td>
+                    <td>80</td>
+                    <td>Hit</td>
+                    <td>7.2</td>
+                </tr>
+                <tr>
+                    <td>26</td>
+                    <td>Temper</td>
+                    <td>2015</td>
+                    <td>NTR</td>
+                    <td>Puri Jagannadh</td>
+                    <td>Action</td>
+                    <td>25</td>
+                    <td>100</td>
+                    <td>Blockbuster</td>
+                    <td>7.1</td>
+                </tr>
+                <tr>
+                    <td>27</td>
+                    <td>Ghazi</td>
+                    <td>2017</td>
+                    <td>Rana Daggubati</td>
+                    <td>Sankalp Reddy</td>
+                    <td>War</td>
+                    <td>20</td>
+                    <td>60</td>
+                    <td>Hit</td>
+                    <td>7.5</td>
+                </tr>
+                <tr>
+                    <td>28</td>
+                    <td>Ok Bangaram</td>
+                    <td>2015</td>
+                    <td>Varun Tej</td>
+                    <td>B.V. Nandini Reddy</td>
+                    <td>Romance</td>
+                    <td>8</td>
+                    <td>25</td>
+                    <td>Average</td>
+                    <td>6.8</td>
+                </tr>
+                <tr>
+                    <td>29</td>
+                    <td>Tholi Prema</td>
+                    <td>2018</td>
+                    <td>Varun Tej</td>
+                    <td>Shiva Nirvana</td>
+                    <td>Romance</td>
+                    <td>10</td>
+                    <td>45</td>
+                    <td>Hit</td>
+                    <td>7.1</td>
+                </tr>
+                <tr>
+                    <td>30</td>
+                    <td>Uppena</td>
+                    <td>2021</td>
+                    <td>Vaisshnav Tej</td>
+                    <td>Bukkapuram Raju</td>
+                    <td>Romance</td>
+                    <td>25</td>
+                    <td>90</td>
+                    <td>Hit</td>
+                    <td>7.2</td>
+                </tr>
+                <tr>
+                    <td>31</td>
+                    <td>Khaleja</td>
+                    <td>2010</td>
+                    <td>Mahesh Babu</td>
+                    <td>Trivikram</td>
+                    <td>Action</td>
+                    <td>25</td>
+                    <td>50</td>
+                    <td>Average</td>
+                    <td>6.9</td>
+                </tr>
+                <tr>
+                    <td>32</td>
+                    <td>Seenu Vasanthi Lakshmi</td>
+                    <td>2004</td>
+                    <td>Rana Daggubati</td>
+                    <td>Raghavendra Rao</td>
+                    <td>Drama</td>
+                    <td>3</td>
+                    <td>10</td>
+                    <td>Flop</td>
+                    <td>6.2</td>
+                </tr>
+                <tr>
+                    <td>33</td>
+                    <td>Seethamma Vakitlo Sirimalle Chettu</td>
+                    <td>2013</td>
+                    <td>Mahesh Babu</td>
+                    <td>Srinivas Avasarala</td>
+                    <td>Family Drama</td>
+                    <td>35</td>
+                    <td>110</td>
+                    <td>Hit</td>
+                    <td>7.5</td>
+                </tr>
+                <tr>
+                    <td>34</td>
+                    <td>Rangasthalam</td>
+                    <td>2018</td>
+                    <td>Ram Charan</td>
+                    <td>Sukumar</td>
+                    <td>Action/Drama</td>
+                    <td>60</td>
+                    <td>215</td>
+                    <td>Blockbuster</td>
+                    <td>8.0</td>
+                </tr>
+                <tr>
+                    <td>35</td>
+                    <td>Sita Ramam</td>
+                    <td>2022</td>
+                    <td>Dulquer Salmaan</td>
+                    <td>Hanu Raghavapudi</td>
+                    <td>Romance/Drama</td>
+                    <td>50</td>
+                    <td>120</td>
+                    <td>Hit</td>
+                    <td>7.8</td>
+                </tr>
+                <tr>
+                    <td>36</td>
+                    <td>Shankarabharanam</td>
+                    <td>1980</td>
+                    <td>J.V. Somayajulu</td>
+                    <td>K. Vishwanath</td>
+                    <td>Musical</td>
+                    <td>0.2</td>
+                    <td>2</td>
+                    <td>Super Hit</td>
+                    <td>8.9</td>
+                </tr>
+                <tr>
+                    <td>37</td>
+                    <td>Simhadri</td>
+                    <td>2003</td>
+                    <td>NTR</td>
+                    <td>Boyapati Srinu</td>
+                    <td>Action</td>
+                    <td>10</td>
+                    <td>50</td>
+                    <td>Blockbuster</td>
+                    <td>7.1</td>
+                </tr>
+                <tr>
+                    <td>38</td>
+                    <td>Kantri</td>
+                    <td>2008</td>
+                    <td>NTR</td>
+                    <td>Meher Ramesh</td>
+                    <td>Action</td>
+                    <td>18</td>
+                    <td>45</td>
+                    <td>Hit</td>
+                    <td>6.5</td>
+                </tr>
+                <tr>
+                    <td>39</td>
+                    <td>Janatha Garage</td>
+                    <td>2016</td>
+                    <td>NTR, Mohanlal</td>
+                    <td>Koratala Siva</td>
+                    <td>Action</td>
+                    <td>75</td>
+                    <td>140</td>
+                    <td>Hit</td>
+                    <td>7.0</td>
+                </tr>
+                <tr>
+                    <td>40</td>
+                    <td>Munna</td>
+                    <td>2007</td>
+                    <td>Prabhas</td>
+                    <td>Vamshi Paidipally</td>
+                    <td>Action</td>
+                    <td>12</td>
+                    <td>35</td>
+                    <td>Average</td>
+                    <td>6.5</td>
+                </tr>
+                <tr>
+                    <td>41</td>
+                    <td>Mirchi</td>
+                    <td>2013</td>
+                    <td>Prabhas</td>
+                    <td>Krishna Vamsi</td>
+                    <td>Action/Romance</td>
+                    <td>40</td>
+                    <td>100</td>
+                    <td>Blockbuster</td>
+                    <td>7.3</td>
+                </tr>
+                <tr>
+                    <td>42</td>
+                    <td>Saaho</td>
+                    <td>2019</td>
+                    <td>Prabhas</td>
+                    <td>Sujeeth</td>
+                    <td>Action</td>
+                    <td>350</td>
+                    <td>433</td>
+                    <td>Hit</td>
+                    <td>5.5</td>
+                </tr>
+                <tr>
+                    <td>43</td>
+                    <td>Ok Bangaram</td>
+                    <td>2015</td>
+                    <td>Varun Tej</td>
+                    <td>B.V. Nandini Reddy</td>
+                    <td>Romance</td>
+                    <td>8</td>
+                    <td>25</td>
+                    <td>Average</td>
+                    <td>6.8</td>
+                </tr>
+                <tr>
+                    <td>44</td>
+                    <td>Tholi Prema</td>
+                    <td>2018</td>
+                    <td>Varun Tej</td>
+                    <td>Shiva Nirvana</td>
+                    <td>Romance</td>
+                    <td>10</td>
+                    <td>45</td>
+                    <td>Hit</td>
+                    <td>7.1</td>
+                </tr>
+                <tr>
+                    <td>45</td>
+                    <td>Gopala Gopala</td>
+                    <td>2015</td>
+                    <td>Pawan Kalyan</td>
+                    <td>Krishna Vamsi</td>
+                    <td>Comedy/Drama</td>
+                    <td>25</td>
+                    <td>90</td>
+                    <td>Hit</td>
+                    <td>6.9</td>
+                </tr>
+                <tr>
+                    <td>46</td>
+                    <td>Bhale Bhale Magadivoy</td>
+                    <td>2015</td>
+                    <td>Nani</td>
+                    <td>Maruthi</td>
+                    <td>Comedy/Romance</td>
+                    <td>8</td>
+                    <td>60</td>
+                    <td>Blockbuster</td>
+                    <td>7.5</td>
+                </tr>
+                <tr>
+                    <td>47</td>
+                    <td>Majili</td>
+                    <td>2019</td>
+                    <td>Naga Chaitanya</td>
+                    <td>Shiva Nirvana</td>
+                    <td>Romance/Drama</td>
+                    <td>30</td>
+                    <td>85</td>
+                    <td>Hit</td>
+                    <td>7.0</td>
+                </tr>
+                <tr>
+                    <td>48</td>
+                    <td>Oopiri</td>
+                    <td>2016</td>
+                    <td>Venkatesh, Karthi</td>
+                    <td>Vamsi Paidipally</td>
+                    <td>Drama</td>
+                    <td>35</td>
+                    <td>95</td>
+                    <td>Hit</td>
+                    <td>7.1</td>
+                </tr>
+                <tr>
+                    <td>49</td>
+                    <td>Janatha Garage</td>
+                    <td>2016</td>
+                    <td>NTR, Mohanlal</td>
+                    <td>Koratala Siva</td>
+                    <td>Action</td>
+                    <td>75</td>
+                    <td>140</td>
+                    <td>Hit</td>
+                    <td>7.0</td>
+                </tr>
+                <tr>
+                    <td>50</td>
+                    <td>Happy Days</td>
+                    <td>2007</td>
+                    <td>Varun Sandesh</td>
+                    <td>Sekhar Kammula</td>
+                    <td>Romance/Drama</td>
+                    <td>5</td>
+                    <td>35</td>
+                    <td>Super Hit</td>
+                    <td>7.8</td>
+                </tr>
+
+
+
+
+                <tr>
+                    <td>51</td>
+                    <td>Kick</td>
+                    <td>2009</td>
+                    <td>Ravi Teja</td>
+                    <td>Surender Reddy</td>
+                    <td>Action</td>
+                    <td>25</td>
+                    <td>70</td>
+                    <td>Hit</td>
+                    <td>7.0</td>
+                </tr>
+                <tr>
+                    <td>52</td>
+                    <td>Vikramarkudu</td>
+                    <td>2006</td>
+                    <td>Ravi Teja</td>
+                    <td>SS Rajamouli</td>
+                    <td>Action</td>
+                    <td>15</td>
+                    <td>50</td>
+                    <td>Super Hit</td>
+                    <td>7.1</td>
+                </tr>
+                <tr>
+                    <td>53</td>
+                    <td>Raja The Great</td>
+                    <td>2017</td>
+                    <td>Ravi Teja</td>
+                    <td>Krishna Marimuthu</td>
+                    <td>Action/Drama</td>
+                    <td>40</td>
+                    <td>85</td>
+                    <td>Hit</td>
+                    <td>6.8</td>
+                </tr>
+                <tr>
+                    <td>54</td>
+                    <td>Balupu</td>
+                    <td>2013</td>
+                    <td>Ravi Teja</td>
+                    <td>Gopichand Malineni</td>
+                    <td>Action/Comedy</td>
+                    <td>20</td>
+                    <td>60</td>
+                    <td>Hit</td>
+                    <td>6.7</td>
+                </tr>
+                <tr>
+                    <td>55</td>
+                    <td>Nannaku Prematho</td>
+                    <td>2016</td>
+                    <td>Jr. NTR</td>
+                    <td>Srinu Vaitla</td>
+                    <td>Action/Drama</td>
+                    <td>50</td>
+                    <td>95</td>
+                    <td>Hit</td>
+                    <td>7.0</td>
+                </tr>
+                <tr>
+                    <td>56</td>
+                    <td>Temper</td>
+                    <td>2015</td>
+                    <td>Jr. NTR</td>
+                    <td>Puri Jagannadh</td>
+                    <td>Action</td>
+                    <td>25</td>
+                    <td>100</td>
+                    <td>Blockbuster</td>
+                    <td>7.1</td>
+                </tr>
+                <tr>
+                    <td>57</td>
+                    <td>Aravinda Sametha Veera Raghava</td>
+                    <td>2018</td>
+                    <td>Jr. NTR</td>
+                    <td>Trivikram</td>
+                    <td>Action/Drama</td>
+                    <td>60</td>
+                    <td>190</td>
+                    <td>Blockbuster</td>
+                    <td>7.5</td>
+                </tr>
+                <tr>
+                    <td>58</td>
+                    <td>Janatha Garage</td>
+                    <td>2016</td>
+                    <td>Jr. NTR, Mohanlal</td>
+                    <td>Koratala Siva</td>
+                    <td>Action</td>
+                    <td>75</td>
+                    <td>140</td>
+                    <td>Hit</td>
+                    <td>7.0</td>
+                </tr>
+                <tr>
+                    <td>59</td>
+                    <td>Rangasthalam</td>
+                    <td>2018</td>
+                    <td>Ram Charan</td>
+                    <td>Sukumar</td>
+                    <td>Action/Drama</td>
+                    <td>60</td>
+                    <td>215</td>
+                    <td>Blockbuster</td>
+                    <td>8.0</td>
+                </tr>
+                <tr>
+                    <td>60</td>
+                    <td>Dhruva</td>
+                    <td>2016</td>
+                    <td>Ram Charan</td>
+                    <td>Suvendu Chowdhury</td>
+                    <td>Action</td>
+                    <td>50</td>
+                    <td>120</td>
+                    <td>Hit</td>
+                    <td>7.0</td>
+                </tr>
+                <tr>
+                    <td>61</td>
+                    <td>Chirutha</td>
+                    <td>2007</td>
+                    <td>Ram Charan</td>
+                    <td>Puri Jagannadh</td>
+                    <td>Action</td>
+                    <td>12</td>
+                    <td>25</td>
+                    <td>Hit</td>
+                    <td>6.5</td>
+                </tr>
+                <tr>
+                    <td>62</td>
+                    <td>Orange</td>
+                    <td>2010</td>
+                    <td>Ram Charan</td>
+                    <td>B. V. Nandini Reddy</td>
+                    <td>Romance</td>
+                    <td>30</td>
+                    <td>35</td>
+                    <td>Average</td>
+                    <td>6.2</td>
+                </tr>
+                <tr>
+                    <td>63</td>
+                    <td>Bruce Lee</td>
+                    <td>2015</td>
+                    <td>Nani</td>
+                    <td>Srinivas Reddy</td>
+                    <td>Action/Romance</td>
+                    <td>10</td>
+                    <td>25</td>
+                    <td>Average</td>
+                    <td>6.5</td>
+                </tr>
+                <tr>
+                    <td>64</td>
+                    <td>Jersey</td>
+                    <td>2019</td>
+                    <td>Nani</td>
+                    <td>Gowtam Tinnanuri</td>
+                    <td>Drama/Sports</td>
+                    <td>30</td>
+                    <td>70</td>
+                    <td>Hit</td>
+                    <td>8.2</td>
+                </tr>
+                <tr>
+                    <td>65</td>
+                    <td>Bhale Bhale Magadivoy</td>
+                    <td>2015</td>
+                    <td>Nani</td>
+                    <td>Maruthi</td>
+                    <td>Comedy/Romance</td>
+                    <td>8</td>
+                    <td>60</td>
+                    <td>Blockbuster</td>
+                    <td>7.5</td>
+                </tr>
+                <tr>
+                    <td>66</td>
+                    <td>Gentleman</td>
+                    <td>2016</td>
+                    <td>Nani</td>
+                    <td>B. V. Nandini Reddy</td>
+                    <td>Romance/Drama</td>
+                    <td>12</td>
+                    <td>35</td>
+                    <td>Hit</td>
+                    <td>7.0</td>
+                </tr>
+                <tr>
+                    <td>67</td>
+                    <td>Eega</td>
+                    <td>2012</td>
+                    <td>Nani</td>
+                    <td>S. S. Rajamouli</td>
+                    <td>Fantasy</td>
+                    <td>30</td>
+                    <td>125</td>
+                    <td>Blockbuster</td>
+                    <td>7.7</td>
+                </tr>
+                <tr>
+                    <td>68</td>
+                    <td>Temper</td>
+                    <td>2015</td>
+                    <td>NTR</td>
+                    <td>Puri Jagannadh</td>
+                    <td>Action</td>
+                    <td>25</td>
+                    <td>100</td>
+                    <td>Blockbuster</td>
+                    <td>7.1</td>
+                </tr>
+                <tr>
+                    <td>69</td>
+                    <td>Kick</td>
+                    <td>2009</td>
+                    <td>Ravi Teja</td>
+                    <td>Surender Reddy</td>
+                    <td>Action</td>
+                    <td>25</td>
+                    <td>70</td>
+                    <td>Hit</td>
+                    <td>7.0</td>
+                </tr>
+                <tr>
+                    <td>70</td>
+                    <td>Race Gurram</td>
+                    <td>2014</td>
+                    <td>Allu Arjun</td>
+                    <td>Surender Reddy</td>
+                    <td>Action</td>
+                    <td>50</td>
+                    <td>100</td>
+                    <td>Blockbuster</td>
+                    <td>7.3</td>
+                </tr>
+                <tr>
+                    <td>71</td>
+                    <td>Ala Vaikunthapurramuloo</td>
+                    <td>2020</td>
+                    <td>Allu Arjun</td>
+                    <td>Trivikram</td>
+                    <td>Drama</td>
+                    <td>100</td>
+                    <td>260</td>
+                    <td>Blockbuster</td>
+                    <td>7.3</td>
+                </tr>
+                <tr>
+                    <td>72</td>
+                    <td>Pushpa</td>
+                    <td>2021</td>
+                    <td>Allu Arjun</td>
+                    <td>Sukumar</td>
+                    <td>Action</td>
+                    <td>200</td>
+                    <td>360</td>
+                    <td>Hit</td>
+                    <td>7.6</td>
+                </tr>
+                <tr>
+                    <td>73</td>
+                    <td>Sarrainodu</td>
+                    <td>2016</td>
+                    <td>Allu Arjun</td>
+                    <td>Boyapati Srinu</td>
+                    <td>Action</td>
+                    <td>40</td>
+                    <td>150</td>
+                    <td>Blockbuster</td>
+                    <td>6.8</td>
+                </tr>
+                <tr>
+                    <td>74</td>
+                    <td>Julayi</td>
+                    <td>2012</td>
+                    <td>Allu Arjun</td>
+                    <td>Trivikram</td>
+                    <td>Action</td>
+                    <td>35</td>
+                    <td>70</td>
+                    <td>Hit</td>
+                    <td>7.2</td>
+                </tr>
+                <tr>
+                    <td>75</td>
+                    <td>Iddarammayilatho</td>
+                    <td>2013</td>
+                    <td>Allu Arjun</td>
+                    <td>Puri Jagannadh</td>
+                    <td>Romance/Action</td>
+                    <td>35</td>
+                    <td>55</td>
+                    <td>Average</td>
+                    <td>6.5</td>
+                </tr>
+                <tr>
+                    <td>76</td>
+                    <td>Magadheera</td>
+                    <td>2009</td>
+                    <td>Ram Charan</td>
+                    <td>S. S. Rajamouli</td>
+                    <td>Fantasy</td>
+                    <td>40</td>
+                    <td>150</td>
+                    <td>Blockbuster</td>
+                    <td>7.7</td>
+                </tr>
+                <tr>
+                    <td>77</td>
+                    <td>Orange</td>
+                    <td>2010</td>
+                    <td>Ram Charan</td>
+                    <td>B. V. Nandini Reddy</td>
+                    <td>Romance</td>
+                    <td>30</td>
+                    <td>35</td>
+                    <td>Average</td>
+                    <td>6.2</td>
+                </tr>
+                <tr>
+                    <td>78</td>
+                    <td>Dhruva</td>
+                    <td>2016</td>
+                    <td>Ram Charan</td>
+                    <td>Suvendu Chowdhury</td>
+                    <td>Action</td>
+                    <td>50</td>
+                    <td>120</td>
+                    <td>Hit</td>
+                    <td>7.0</td>
+                </tr>
+                <tr>
+                    <td>79</td>
+                    <td>Chirutha</td>
+                    <td>2007</td>
+                    <td>Ram Charan</td>
+                    <td>Puri Jagannadh</td>
+                    <td>Action</td>
+                    <td>12</td>
+                    <td>25</td>
+                    <td>Hit</td>
+                    <td>6.5</td>
+                </tr>
+                <tr>
+                    <td>80</td>
+                    <td>Attarintiki Daredi</td>
+                    <td>2013</td>
+                    <td>Pawan Kalyan</td>
+                    <td>Trivikram</td>
+                    <td>Drama</td>
+                    <td>50</td>
+                    <td>187</td>
+                    <td>Blockbuster</td>
+                    <td>7.3</td>
+                </tr>
+                <tr>
+                    <td>81</td>
+                    <td>Gabbar Singh</td>
+                    <td>2012</td>
+                    <td>Pawan Kalyan</td>
+                    <td>Harish Shankar</td>
+                    <td>Action</td>
+                    <td>30</td>
+                    <td>150</td>
+                    <td>Blockbuster</td>
+                    <td>7.1</td>
+                </tr>
+                <tr>
+                    <td>82</td>
+                    <td>Jalsa</td>
+                    <td>2008</td>
+                    <td>Pawan Kalyan</td>
+                    <td>Trivikram</td>
+                    <td>Action</td>
+                    <td>25</td>
+                    <td>50</td>
+                    <td>Hit</td>
+                    <td>7.4</td>
+                </tr>
+                <tr>
+                    <td>83</td>
+                    <td>Tholi Prema</td>
+                    <td>2018</td>
+                    <td>Varun Tej</td>
+                    <td>Shiva Nirvana</td>
+                    <td>Romance</td>
+                    <td>10</td>
+                    <td>45</td>
+                    <td>Hit</td>
+                    <td>7.1</td>
+                </tr>
+                <tr>
+                    <td>84</td>
+                    <td>Fidaa</td>
+                    <td>2017</td>
+                    <td>Varun Tej</td>
+                    <td>Sekhar Kammula</td>
+                    <td>Romance</td>
+                    <td>10</td>
+                    <td>90</td>
+                    <td>Blockbuster</td>
+                    <td>7.4</td>
+                </tr>
+                <tr>
+                    <td>85</td>
+                    <td>Uppena</td>
+                    <td>2021</td>
+                    <td>Vaisshnav Tej</td>
+                    <td>Bukkapuram Raju</td>
+                    <td>Romance</td>
+                    <td>25</td>
+                    <td>90</td>
+                    <td>Hit</td>
+                    <td>7.2</td>
+                </tr>
+                <tr>
+                    <td>86</td>
+                    <td>Maharshi</td>
+                    <td>2019</td>
+                    <td>Mahesh Babu</td>
+                    <td>Vamshi Paidipally</td>
+                    <td>Drama</td>
+                    <td>100</td>
+                    <td>175</td>
+                    <td>Hit</td>
+                    <td>7.2</td>
+                </tr>
+                <tr>
+                    <td>87</td>
+                    <td>Sarileru Neekevvaru</td>
+                    <td>2020</td>
+                    <td>Mahesh Babu</td>
+                    <td>Anil Ravipudi</td>
+                    <td>Action</td>
+                    <td>75</td>
+                    <td>260</td>
+                    <td>Blockbuster</td>
+                    <td>6.0</td>
+                </tr>
+                <tr>
+                    <td>88</td>
+                    <td>Pokiri</td>
+                    <td>2006</td>
+                    <td>Mahesh Babu</td>
+                    <td>Puri Jagannadh</td>
+                    <td>Action</td>
+                    <td>12</td>
+                    <td>40</td>
+                    <td>Industry Hit</td>
+                    <td>8.0</td>
+                </tr>
+                <tr>
+                    <td>89</td>
+                    <td>Businessman</td>
+                    <td>2012</td>
+                    <td>Mahesh Babu</td>
+                    <td>Puri Jagannadh</td>
+                    <td>Action</td>
+                    <td>40</td>
+                    <td>80</td>
+                    <td>Hit</td>
+                    <td>7.2</td>
+                </tr>
+                <tr>
+                    <td>90</td>
+                    <td>Krack</td>
+                    <td>2021</td>
+                    <td>Ravi Teja</td>
+                    <td>Gopichand Malineni</td>
+                    <td>Action</td>
+                    <td>35</td>
+                    <td>70</td>
+                    <td>Hit</td>
+                    <td>7.2</td>
+                </tr>
+                <tr>
+                    <td>91</td>
+                    <td>iSmart Shankar</td>
+                    <td>2019</td>
+                    <td>Ram</td>
+                    <td>Puri Jagannadh</td>
+                    <td>Action</td>
+                    <td>40</td>
+                    <td>90</td>
+                    <td>Hit</td>
+                    <td>6.8</td>
+                </tr>
+                <tr>
+                    <td>92</td>
+                    <td>Major</td>
+                    <td>2022</td>
+                    <td>Adivi Sesh</td>
+                    <td>Sashi Kiran Tikka</td>
+                    <td>Biopic</td>
+                    <td>25</td>
+                    <td>66</td>
+                    <td>Hit</td>
+                    <td>8.1</td>
+                </tr>
+                <tr>
+                    <td>93</td>
+                    <td>Agent Sai Srinivasa Athreya</td>
+                    <td>2019</td>
+                    <td>Naveen Polishetty</td>
+                    <td>Swaroop RSJ</td>
+                    <td>Comedy</td>
+                    <td>2</td>
+                    <td>20</td>
+                    <td>Super Hit</td>
+                    <td>8.4</td>
+                </tr>
+                <tr>
+                    <td>94</td>
+                    <td>Eega</td>
+                    <td>2012</td>
+                    <td>Nani</td>
+                    <td>S. S. Rajamouli</td>
+                    <td>Fantasy</td>
+                    <td>30</td>
+                    <td>125</td>
+                    <td>Blockbuster</td>
+                    <td>7.7</td>
+                </tr>
+                <tr>
+                    <td>95</td>
+                    <td>Businessman</td>
+                    <td>2012</td>
+                    <td>Mahesh Babu</td>
+                    <td>Puri Jagannadh</td>
+                    <td>Action</td>
+                    <td>40</td>
+                    <td>80</td>
+                    <td>Hit</td>
+                    <td>7.2</td>
+                </tr>
+                <tr>
+                    <td>96</td>
+                    <td>Krack</td>
+                    <td>2021</td>
+                    <td>Ravi Teja</td>
+                    <td>Gopichand Malineni</td>
+                    <td>Action</td>
+                    <td>35</td>
+                    <td>70</td>
+                    <td>Hit</td>
+                    <td>7.2</td>
+                </tr>
+                <tr>
+                    <td>97</td>
+                    <td>iSmart Shankar</td>
+                    <td>2019</td>
+                    <td>Ram</td>
+                    <td>Puri Jagannadh</td>
+                    <td>Action</td>
+                    <td>40</td>
+                    <td>90</td>
+                    <td>Hit</td>
+                    <td>6.8</td>
+                </tr>
+                <tr>
+                    <td>98</td>
+                    <td>Major</td>
+                    <td>2022</td>
+                    <td>Adivi Sesh</td>
+                    <td>Sashi Kiran Tikka</td>
+                    <td>Biopic</td>
+                    <td>25</td>
+                    <td>66</td>
+                    <td>Hit</td>
+                    <td>8.1</td>
+                </tr>
+                <tr>
+                    <td>99</td>
+                    <td>Agent Sai Srinivasa Athreya</td>
+                    <td>2019</td>
+                    <td>Naveen Polishetty</td>
+                    <td>Swaroop RSJ</td>
+                    <td>Comedy</td>
+                    <td>2</td>
+                    <td>20</td>
+                    <td>Super Hit</td>
+                    <td>8.4</td>
+                </tr>
+                <tr>
+                    <td>100</td>
+                    <td>Businessman</td>
+                    <td>2012</td>
+                    <td>Mahesh Babu</td>
+                    <td>Puri Jagannadh</td>
+                    <td>Action</td>
+                    <td>40</td>
+                    <td>80</td>
+                    <td>Hit</td>
+                    <td>7.2</td>
+                </tr>
+
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Installing jQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <!-- Installing Plugin -->
+    <script src="https://cdn.datatables.net/2.3.7/js/dataTables.min.js"></script>
+    <!-- calling Method -->
+    <script>
+        $(document).ready(function () {
+            $('#myTable').DataTable();
+        });
+    </script>
+</body>
+
+</html>
